@@ -1,0 +1,6 @@
+{
+  "name": "3G — GRUB & GDM Customizer",
+  "description": "User-friendly Linux desktop customization studio for GRUB2 and GDM themes, with Debian, Fedora, and Arch installation scripts by AwaizAzam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
